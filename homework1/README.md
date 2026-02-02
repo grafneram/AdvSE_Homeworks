@@ -8,7 +8,7 @@ Ensure that the enviornment is active:
 Then run pytest to see which tests passed or failed
 - pytest
 
-
 # IMPORTANT NOTE: Please ensure that you are within the env and are NOT using the play button for task7.py if you are running from this file, then use this command instead:
-# - python ~/AdvSE/homeworks/homework1/src/task7.py
+# python ~/AdvSE/homeworks/homework1/src/task7.py
+# Otherwise you will see this error: ModuleNotFoundError: No module named 'numpy'
 
