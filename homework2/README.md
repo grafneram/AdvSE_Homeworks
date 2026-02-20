@@ -3,8 +3,8 @@ Ashley Grafner
 Homework 2 AdvSE
 README.md file for HW2
 
-# Setup Instructions:
-# 1. Clone Repository
+
+# 1. Setup Instructions: Clone Repository
 
 git clone https://github.com/UCCS-CS4300-5300/agrafner.git
 cd agrafner/homework2/movie_theater_booking
