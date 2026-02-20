@@ -9,6 +9,10 @@ README.md file for HW2
 - git clone https://github.com/UCCS-CS4300-5300/agrafner.git
 - cd ~/AdvSE/homeworks/homework2/movie_theater_booking
 
+# 1.5 Dependencies you may need to install:
+- pip install dj-database-url
+- pip install djangorestframework
+
 # 2. Create virtual env
 
 - python3 -m venv myenv --system-site-packages
@@ -23,6 +27,8 @@ README.md file for HW2
 
 # 4. Run tests
 - python manage.py test
+
+<img width="1114" height="192" alt="image" src="https://github.com/user-attachments/assets/ef49928d-ddd7-4a8e-af02-4036b8b275db" />
 
 # 5. Deploy on render
 1. Go to https://render.com/
