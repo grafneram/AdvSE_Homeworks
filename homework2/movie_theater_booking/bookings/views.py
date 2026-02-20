@@ -45,6 +45,8 @@ def seat_booking(request, movie_id):
                  {'movie': movie, 'seats': seats})
 
 def booking_history(request):
+    if not request.user.is_authenticated:
+        return render(request, 'bookings/login_required.html')  # or show a message
+
     bookings = Booking.objects.filter(user=request.user)
-    return render(request, 'bookings/booking_history.html', 
-                 {'bookings': bookings})
+    return render(request, 'bookings/booking_history.html', {'bookings': bookings})
