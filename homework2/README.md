@@ -1,7 +1,7 @@
-# Ashley Grafner
-# 02/20/2026
-# Homework 2 AdvSE
-# README.md file for HW2
+Ashley Grafner
+02/20/2026
+Homework 2 AdvSE
+README.md file for HW2
 
 # Setup Instructions:
 # 1. Clone Repository
@@ -36,6 +36,8 @@ python manage.py test
 6. Then click Manual Deploy -> Deploy Latest Commit
 7. Then click the http that is deployed which in my case was: https://movie-theater-booking-5h9o.onrender.com/
 - If manual deploying again it might be a diffrent url that this but similar
+<img width="2272" height="332" alt="image" src="https://github.com/user-attachments/assets/b2ffa2fc-35aa-4b39-aeb0-da774d5943d5" />
+<img width="2208" height="286" alt="image" src="https://github.com/user-attachments/assets/263886e6-30a0-4c77-832d-efe119d77610" />
 
 # Sources Utlized to write code, deploy to render, and info about testing
 - https://docs.djangoproject.com/en/6.0/intro/tutorial01/
@@ -46,7 +48,7 @@ python manage.py test
 - https://docs.djangoproject.com/en/6.0/
 
 # NOTE: Use of AI was used in coming up with ideas for the html elements for the following files:
-# AI was used specfically for styling choices and NOT generation of full code.
-# All 4 of these html files are based on the example given in the Homework 2 documenation but use minimal AI in terms of style:
+AI was used specfically for styling choices and NOT generation of full code.
+All 4 of these html files are based on the example given in the Homework 2 documenation but use minimal AI in terms of style:
 - base.html, booking_history.html, movie_list.html, seat_booking.html
 
