@@ -6,21 +6,21 @@ README.md file for HW2
 
 # 1. Setup Instructions: Clone Repository
 
-git clone https://github.com/UCCS-CS4300-5300/agrafner.git
-cd agrafner/homework2/movie_theater_booking
+- git clone https://github.com/UCCS-CS4300-5300/agrafner.git
+- cd agrafner/homework2/movie_theater_booking
 
 # 2. Create virtual env
 
-python3 -m venv myenv --system-site-packages
-source myenv/bin/activate
+- python3 -m venv myenv --system-site-packages
+- source myenv/bin/activate
 
 # 3. Run application locally
 
-python manage.py runserver
+- python manage.py runserver
    - Then click open in browser when the popup appears
 
 # 4. Run tests
-python manage.py test
+- python manage.py test
 
 # 5. Deploy on render
 1. Go to https://render.com/
@@ -28,14 +28,14 @@ python manage.py test
 3. Go to Dashboard -> New -> Webservice
 4. Use local branch or directly UCCS-CS4300-5300 / agrafner
 5. Fill in with the following settings:
-- Name : movie-theater-booking
-- Repo: https://github.com/UCCS-CS4300-5300/agrafner
-- Root Directory: homework2/movie_theater_booking
-- Build command: pip install -r requirements.txt
-- Start command: gunicorn movie_theater_booking.wsgi
+   - Name : movie-theater-booking
+   - Repo: https://github.com/UCCS-CS4300-5300/agrafner
+   - Root Directory: homework2/movie_theater_booking
+   - Build command: pip install -r requirements.txt
+   - Start command: gunicorn movie_theater_booking.wsgi
 6. Then click Manual Deploy -> Deploy Latest Commit
 7. Then click the http that is deployed which in my case was: https://movie-theater-booking-5h9o.onrender.com/
-- If manual deploying again it might be a diffrent url that this but similar
+   - If manual deploying again it might be a diffrent url that this but similar
 <img width="2272" height="332" alt="image" src="https://github.com/user-attachments/assets/b2ffa2fc-35aa-4b39-aeb0-da774d5943d5" />
 <img width="2208" height="286" alt="image" src="https://github.com/user-attachments/assets/263886e6-30a0-4c77-832d-efe119d77610" />
 
