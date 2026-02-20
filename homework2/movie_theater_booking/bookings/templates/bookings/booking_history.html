@@ -1,23 +1,17 @@
 {% extends 'bookings/base.html' %}
 {% block title %}Booking History{% endblock %}
+
 {% block content %}
-<h2>My Booking History</h2>
-<table class="table table-striped">
-    <thead>
-        <tr>
-            <th>Movie</th>
-            <th>Seat</th>
-            <th>Booking Date</th>
-        </tr>
-    </thead>
-    <tbody>
-        {% for booking in bookings %}
-        <tr>
-            <td>{{ booking.movie.title }}</td>
-            <td>{{ booking.seat.seat_number }}</td>
-            <td>{{ booking.booking_date|date:"Y-m-d H:i" }}</td>
-        </tr>
-        {% endfor %}
-    </tbody>
-</table>
+<h2>Your Bookings</h2>
+{% if bookings %}
+<ul class="list-group">
+  {% for booking in bookings %}
+    <li class="list-group-item">
+      {{ booking.movie.title }} - Seat {{ booking.seat.seat_number }} - {{ booking.booking_date }}
+    </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>No bookings found. You might want to <a href="{% url 'movie_list' %}">book a seat</a>!</p>
+{% endif %}
 {% endblock %}
