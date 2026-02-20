@@ -7,7 +7,7 @@ README.md file for HW2
 # 1. Setup Instructions: Clone Repository
 
 - git clone https://github.com/UCCS-CS4300-5300/agrafner.git
-- cd ~/AdvSE/homeworks/homework2
+- cd ~/AdvSE/homeworks/homework2/movie_theater_booking
 
 # 2. Create virtual env
 
