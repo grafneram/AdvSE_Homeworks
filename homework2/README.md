@@ -20,7 +20,7 @@ README.md file for HW2
 
 # 3. Run application locally
 
-- python manage.py runserver
+- python3 manage . py runserver 0.0.0.0:3000
    - Then click open in browser when the popup appears
 <img width="2089" height="239" alt="image" src="https://github.com/user-attachments/assets/9a5adde1-4824-4b20-9698-3722b7c04e6e" />
 
