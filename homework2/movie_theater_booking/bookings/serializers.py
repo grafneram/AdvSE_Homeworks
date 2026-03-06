@@ -1,3 +1,4 @@
+# bookings/serializers.py
 from rest_framework import serializers
 from .models import Movie, Seat, Booking
 
@@ -18,5 +19,18 @@ class BookingSerializer(serializers.ModelSerializer):
     class Meta:
         model = Booking
         fields = ['id', 'movie', 'movie_title', 'seat', 'seat_number', 
-                 'user', 'booking_date']
+                  'user', 'booking_date']
         read_only_fields = ['booking_date']
+
+    # Validate seat availability
+    def validate_seat(self, value):
+        if value.is_booked:
+            raise serializers.ValidationError("This seat is already booked.")
+        return value
+
+    # Mark seat as booked when creating a booking
+    def create(self, validated_data):
+        seat = validated_data['seat']
+        seat.is_booked = True
+        seat.save()
+        return super().create(validated_data)
